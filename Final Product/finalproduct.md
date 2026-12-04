@@ -1,5 +1,5 @@
 Milestone status: 
-- We completed an interactive Pure Data instrument with a spring-block exciter driving brittle and ductile modal resonators, plus a depth control that blends between them. Beyond the original plan, we added geophone field recordings, drawable amplitude envelopes, and a master delay. We didn't get to the listening tests we had talked about in the original plan to verify realism. 
+- We completed an interactive Pure Data instrument with a spring-block exciter driving brittle and ductile modal resonators, plus a depth control that blends between them. Beyond the original plan, we added geophone field recordings, drawable amplitude envelopes, and a master delay. We didn't get to the listening tests we had talked about in the original plan to verify realistic quality. 
 
 Surprises and challenges: What challenges and surprises did you encounter that affected your ability to progress according to plan?
 - Designing resonators from written descriptions of geological sound made it hard to judge whether the models sounded convincing without real reference data. Learning Pure Data's signal and control flow, such as real-time parameter updates and subpatch organization, also took more time than expected.
