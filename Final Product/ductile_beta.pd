@@ -1,4 +1,4 @@
-#N canvas 4 0 2048 1166 12;
+#N canvas 1 1 2028 1146 12;
 #X obj 23 34 noise~;
 #X obj 148 293 line~;
 #X obj 78 367 *~;
@@ -719,7 +719,7 @@
 #X text 326 209 trigger input;
 #X text 237 71 0-1 crackle param;
 #X obj 4 190 expr~ $v1 > (($f2 * .03) + .83);
-#X obj 343 1048 output~;
+#X obj 343 1048 outlet~;
 #X connect 0 0 35 0;
 #X connect 0 0 35 1;
 #X connect 1 0 2 1;

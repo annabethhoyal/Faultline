@@ -31,8 +31,8 @@ void loop() {
   long duration = pulseIn(echoPin, HIGH);
 
   // Calculate distance in centimeters,
-  float distance = constrain(((duration * 0.0343) / 2.0), 1, 50);
-  float toPD = ((distance)-1)/49;
+  float distance = constrain(((duration * 0.0343) / 2.0), 1, 50); //actual physical distance
+  float toPD = ((distance)-1)/49; //val going to dp (0-1)
   float depth = (toPD*3500)+13000; //imaginary depth of brittle/ductile transition
 
   Serial.println(toPD);
