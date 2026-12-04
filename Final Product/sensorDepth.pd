@@ -1,4 +1,4 @@
-#N canvas -8 0 1022 1156 12;
+#N canvas 0 0 1022 1156 12;
 #X declare -path libs/comport -path libs/cyclone -path libs/iemlib -lib iemlib;
 #X obj 279 164 comport 0 115200;
 #X msg 239 96 devices;
