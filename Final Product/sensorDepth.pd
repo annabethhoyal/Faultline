@@ -1,5 +1,5 @@
 #N canvas 0 0 1022 1156 12;
-#X declare -path libs/comport -path libs/cyclone -path libs/iemlib -lib iemlib;
+#X declare -path libs/comport -path libs/cyclone -lib cyclone -path libs/iemlib -lib iemlib;
 #X obj 279 164 comport 0 115200;
 #X msg 239 96 devices;
 #X msg 576 83 close;
@@ -12,8 +12,8 @@
 #X obj 272 344 list tosymbol;
 #X obj 276 394 fromsymbol;
 #X floatatom 227 493 28 0 0 0 - - - 0;
-#X obj 534 340 declare -path libs/comport -path libs/cyclone -path libs/iemlib -lib iemlib;
 #X text 655 282 needs 3 libraries to work;
+#X obj 534 340 declare -path libs/comport -path libs/cyclone -lib cyclone -path libs/iemlib -lib iemlib;
 #X connect 0 0 7 0;
 #X connect 1 0 0 0;
 #X connect 2 0 0 0;
