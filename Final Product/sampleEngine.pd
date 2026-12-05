@@ -1,0 +1,11 @@
+#N canvas 4 76 2560 1464 10;
+#X obj 20 130 sampleBank brittle 11;
+#X obj 220 130 sampleBank ductile 15;
+#X obj 123 81 inlet;
+#X obj 250 98 inlet;
+#X obj 242 200 outlet~;
+#X obj 89 232 outlet~;
+#X connect 0 0 5 0;
+#X connect 1 0 4 0;
+#X connect 2 0 0 0;
+#X connect 3 0 1 0;

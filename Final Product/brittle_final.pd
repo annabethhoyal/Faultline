@@ -1,4 +1,4 @@
-#N canvas 328 257 1126 836 12;
+#N canvas 750 527 1126 836 12;
 #X obj 177 347 vline~;
 #X obj 503 260 noise~;
 #X obj 285 403 *~;
@@ -38,10 +38,13 @@
 #X obj 733 503 mode2 147 0.989611 0.01;
 #X text 396 399 8 modes with inputs: frequency \, radius \, amplitude;
 #X obj 233 30 inlet;
-#X obj 315 27 inlet;
-#X obj 465 27 inlet;
-#X obj 629 21 inlet;
 #X obj 350 639 outlet~;
+#X obj 311 27 loadbang;
+#X obj 462 19 loadbang;
+#X msg 323 61 0;
+#X msg 484 54 1;
+#X msg 584 55 1;
+#X obj 587 22 loadbang;
 #X connect 0 0 2 0;
 #X connect 1 0 4 0;
 #X connect 2 0 29 0;
@@ -52,7 +55,7 @@
 #X connect 2 0 35 0;
 #X connect 2 0 36 0;
 #X connect 2 0 33 0;
-#X connect 3 0 42 0;
+#X connect 3 0 39 0;
 #X connect 4 0 26 0;
 #X connect 6 0 8 0;
 #X connect 6 1 5 0;
@@ -81,6 +84,9 @@
 #X connect 35 0 27 0;
 #X connect 36 0 27 0;
 #X connect 38 0 7 0;
-#X connect 39 0 20 0;
-#X connect 40 0 23 0;
-#X connect 41 0 24 0;
+#X connect 40 0 42 0;
+#X connect 41 0 43 0;
+#X connect 42 0 20 0;
+#X connect 43 0 23 0;
+#X connect 44 0 24 0;
+#X connect 45 0 44 0;
